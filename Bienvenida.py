@@ -1,2 +1,3 @@
-#!/bin/bash
-print("Hola, mundo en Python!")
+import streamlit as st
+
+st.write("Hello World")
